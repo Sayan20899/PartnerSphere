@@ -1,0 +1,11 @@
+
+apiVersion: 1
+providers:
+  - name: PartnerSphere
+    orgId: 1
+    folder: PartnerSphere
+    type: file
+    disableDeletion: false
+    editable: true
+    options:
+      path: /var/lib/grafana/dashboards
